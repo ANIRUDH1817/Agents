@@ -1,0 +1,10 @@
+services:
+  email-agent:
+    build: .
+    env_file:
+      - .env
+    environment:
+      - SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
+    volumes:
+      - .:/app
+    restart: "no"
